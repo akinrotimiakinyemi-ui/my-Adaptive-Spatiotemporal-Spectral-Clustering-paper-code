@@ -159,14 +159,14 @@ Run Scripts 01–08 and 16 first (they write the processed matrices and the DRC 
 
 ```bash
 pip install geopandas matplotlib-scalebar          # extra dependencies for the maps
-python notebooks/18_geoboundaries_adjacency_check.py   # polygon adjacency graph + comparison with hand-built graph
-python notebooks/17_revision_robust_reanalysis.py      # West Africa: 2 graphs x 3 cleaning variants x 100 k-means seeds (~15 min)
-python notebooks/19_revision_drc_reanalysis.py         # DRC: AST-GL + both baselines, 100 seeds (~10 min)
-python notebooks/23_revision_k_sensitivity.py          # k = 4..10
-python notebooks/20_revision_figures_maps.py           # Figures 2 and 4
-python notebooks/21_revision_framework_figure.py       # Figure 1
-python notebooks/22_revision_figures_data_drc.py       # Figures 3, 7, 8
-python notebooks/24_revision_figures_coupling.py       # Figures 5, 6
+python 18_geoboundaries_adjacency_check.py   # polygon adjacency graph + comparison with hand-built graph
+python 17_revision_robust_reanalysis.py      # West Africa: 2 graphs x 3 cleaning variants x 100 k-means seeds (~15 min)
+python 19_revision_drc_reanalysis.py         # DRC: AST-GL + both baselines, 100 seeds (~10 min)
+python 23_revision_k_sensitivity.py          # k = 4..10
+python 20_revision_figures_maps.py           # Figures 2 and 4
+python 21_revision_framework_figure.py       # Figure 1
+python 22_revision_figures_data_drc.py       # Figures 3, 7, 8
+python 24_revision_figures_coupling.py       # Figures 5, 6
 ```
 
 Key changes relative to the original scripts:
