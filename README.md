@@ -44,27 +44,27 @@ python 04_anomaly_detection_correction.py
 python 05_build_adjacency_graph.py
 
 # Step 6-7: Baselines
-python notebooks/06_baseline_static_spectral.py
-python notebooks/07_baseline_scan_statistic.py      # ~90 seconds
+python 06_baseline_static_spectral.py
+python 07_baseline_scan_statistic.py      # ~90 seconds
 
 # Step 8: Proposed method
-python notebooks/08_adaptive_spatiotemporal_laplacian.py
+python 08_adaptive_spatiotemporal_laplacian.py
 
 # Step 9-10: Ablation study
-python notebooks/09_ablation_fixed_coupling.py
-python notebooks/10_consolidate_ablation_comparison.py
+python 09_ablation_fixed_coupling.py
+python 10_consolidate_ablation_comparison.py
 
 # Step 11-13: Evaluation (11 and 12 are documented flawed designs — kept for audit)
-python notebooks/11_head_to_head_validation_v1_FLAWED.py
-python notebooks/12_head_to_head_validation_v2_ARI_NMI.py
-python notebooks/13_head_to_head_validation_v3_purity.py  # <-- FINAL RESULTS (Table 1)
+python 11_head_to_head_validation_v1_FLAWED.py
+python 12_head_to_head_validation_v2_ARI_NMI.py
+python 13_head_to_head_validation_v3_purity.py  # <-- FINAL RESULTS (Table 1)
 
 # Step 14-15: Additional ablations
-python notebooks/14_phase_sensitivity_ablation.py
-python notebooks/15_transition_responsiveness_test.py     # <-- FINAL RESULTS (Table 2)
+python 14_phase_sensitivity_ablation.py
+python 15_transition_responsiveness_test.py     # <-- FINAL RESULTS (Table 2)
 
 # Step 16: DRC cross-validation
-python notebooks/16_drc_cross_validation.py               # <-- FINAL RESULTS (Table 4 & 5)
+python 16_drc_cross_validation.py               # <-- FINAL RESULTS (Table 4 & 5)
 ```
 
 **Total runtime:** ~5–8 minutes on a standard laptop.
