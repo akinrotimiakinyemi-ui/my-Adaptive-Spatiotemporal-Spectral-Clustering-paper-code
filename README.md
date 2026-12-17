@@ -37,11 +37,11 @@ of previous scripts.
 
 ```bash
 # Step 1-5: Data pipeline
-python notebooks/01_consolidate_west_africa.py
-python notebooks/02_normalize_signals.py
-python notebooks/03_build_matrix_and_sanity_check.py
-python notebooks/04_anomaly_detection_correction.py
-python notebooks/05_build_adjacency_graph.py
+python 01_consolidate_west_africa.py
+python 02_normalize_signals.py
+python 03_build_matrix_and_sanity_check.py
+python 04_anomaly_detection_correction.py
+python 05_build_adjacency_graph.py
 
 # Step 6-7: Baselines
 python notebooks/06_baseline_static_spectral.py
@@ -162,7 +162,7 @@ python notebooks/24_revision_figures_coupling.py       # Figures 5, 6
 
 Key changes relative to the original scripts:
 
-* `src/astgl_core.py` holds one shared implementation. It uses an exact dense eigensolver
+* `astgl_core.py` holds one shared implementation. It uses an exact dense eigensolver
   (`numpy.linalg.eigh`) instead of ARPACK (`eigsh`), whose random start vector made results
   machine-dependent, and reports k-means-dependent results over seeds 0–99.
 * The primary West Africa graph is derived from geoBoundaries polygons (shared border >= 5 km),
