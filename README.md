@@ -92,8 +92,17 @@ The scan statistic (Script 07, 999 permutations) is the longest step.
 | 14 | Phase sensitivity ablation (early vs. late outbreak) | phase_sensitivity_ablation.csv |
 | 15 | **Transition responsiveness test (FINAL, Table 2)** | transition_responsiveness_results.csv |
 | 16 | **DRC North Kivu cross-validation (FINAL, Tables 4 & 5)** | drc_adaptive_clusters.csv |
+| 17 | Robust West Africa reanalysis using alternative spatial graphs, cleaning variants and multiple random seeds | Revised West Africa evaluation and robustness results |
+| 18 | Check and compare administrative adjacency derived from geoBoundaries polygons against the original adjacency graph | revision_adjacency_comparison.csv; admin_unit_adjacency_geoboundaries.json |
+| 19 | Revised DRC analysis, including AST-GL and baseline comparisons across multiple random seeds | revision_drc_eval.csv; revision_drc_baselines.json |
+| 20 | Generate revised geographical maps and cluster visualisations | Revised study-area and cluster-map figures |
+| 21 | Generate the revised AST-GL framework illustration | fig1_framework.png |
+| 22 | Generate revised data-related and DRC visualisations | Data-cleaning and DRC figure files |
+| 23 | Conduct sensitivity analysis across different numbers of clusters (k = 4–10) | revision_wa_k_sensitivity.csv |
+| 24 | Generate revised figures illustrating clustering stability and responsiveness | fig5_stability.png; fig6_responsiveness.png |
 
 ---
+
 
 ## Key parameters
 
